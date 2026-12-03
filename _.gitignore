@@ -1,0 +1,14 @@
+# Virtual environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Private data: face encodings and attendance records must not be public
+attendance.db
+*.db
+*.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
